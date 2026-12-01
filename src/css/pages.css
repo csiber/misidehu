@@ -1528,3 +1528,15 @@
 .related__card-desc {
   font-size: 12px; line-height: 1.55; color: var(--text-dim); margin: 0;
 }
+
+/* Ajánló: AikaHub (fő) + PromNET (mellék), a lábléc fölött */
+.ajanlo { padding: 48px 0; border-top: 1px solid var(--panel-line); }
+.ajanlo__inner { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+.ajanlo__fo, .ajanlo__mellek { display: flex; flex-direction: column; gap: 10px; padding: 24px; background: var(--panel); border: 1px solid var(--panel-line); text-decoration: none; color: var(--text); transition: border-color .2s; }
+.ajanlo__fo:hover, .ajanlo__mellek:hover, .ajanlo__fo:focus-visible, .ajanlo__mellek:focus-visible { border-color: var(--panel-line-strong); }
+.ajanlo__cim { font-size: 1.8rem; font-weight: 700; color: var(--pink); line-height: 1.1; }
+.ajanlo__cim--kis { font-size: 1.3rem; color: var(--text); }
+.ajanlo__szoveg { color: var(--text-dim); line-height: 1.5; }
+.ajanlo__kis { color: var(--text-mute); font-size: .85rem; }
+.ajanlo__gomb { align-self: flex-start; margin-top: 6px; }
+@media (max-width: 720px) { .ajanlo__inner { grid-template-columns: 1fr; } }
