@@ -1539,4 +1539,14 @@
 .ajanlo__szoveg { color: var(--text-dim); line-height: 1.5; }
 .ajanlo__kis { color: var(--text-mute); font-size: .85rem; }
 .ajanlo__gomb { align-self: flex-start; margin-top: 6px; }
-@media (max-width: 720px) { .ajanlo__inner { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 720px) {
+  .ajanlo { padding: 28px 0; }
+  .ajanlo__inner { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .ajanlo__fo { padding: 18px; gap: 8px; }
+  .ajanlo__fo .kicker { margin-bottom: 4px; }
+  .ajanlo__cim { font-size: 1.45rem; }
+  .ajanlo__szoveg { font-size: .95rem; }
+  .ajanlo__gomb { align-self: stretch; justify-content: center; text-align: center; }
+  .ajanlo__mellek { padding: 12px 18px; gap: 4px; background: transparent; }
+  .ajanlo__cim--kis { font-size: 1.05rem; }
+}
